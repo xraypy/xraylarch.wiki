@@ -1,20 +1,12 @@
 ## Xray Larch Wiki
 
 Welcome to the Wiki for X-ray Larch!  These pages will outline and discuss
-development of Larch.  This will includethe work outlined in the NSF
-Proposal 1450468 _Integration of Synchrotron X-Ray Analysis Software Methods into_
-_the Larch Framework_
+development plans for Larch.  This will include the work outlined in the
+NSF Proposal 1450468 _Integration of Synchrotron X-Ray Analysis Software
+Methods into the Larch Framework_ (see
+[NSF1450468](https://github.com/xraypy/xraylarch/wiki/NSF1450468)), but
+also include discussion of developments not outlind in that proposal.
 
-
-The NSF Proposal identifies  three key areas for adding capabilities into
-Larch by integrating:
-
-
-1. Improved EXAFS analysis methods:
-    * incorporation of Feff8.5 for EXAFS into Larch.
-    * improved XANES fitting (pre-edge peaks and/or sums of spectral components)
-2. Robust and automated Quantitative X-ray Fluorescence Analysis, as available in PyMca or GeoPIXE.
-3. Automated Phase Identification and Pattern matching for powder diffraction data.
 
 Other areas for discussion and development include over the next years
 should also include some _Project Design_ issues:
@@ -26,8 +18,8 @@ should also include some _Project Design_ issues:
 
 There are also numerous _functionality/feature_ ideas.
 
+[NSF1450468](https://github.com/xraypy/xraylarch/wiki/NSF1450468)
 
 [Development Roadmap](https://github.com/xraypy/xraylarch/wiki/Roadmap)
-
 
 [Workshop Planning](https://github.com/xraypy/xraylarch/wiki/Workshop1)
