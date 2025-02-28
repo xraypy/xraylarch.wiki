@@ -1,0 +1,27 @@
+## Larch Development Roadmap
+
+Revising the public wiki for development topics
+
+
+### 2025-Feb-28 meeting notes
+
+1. Larix tasks related to pre-edge/normalization
+    - add: plot multiple spectra with energy relative to E0
+    - add: read in data as normalized data, do not re-do normalization
+    - add: option to normalize by area, option to normalize by "max-min"
+
+2. Python/Larix Data Groups
+   - create and use XASGroup that acts more object-like, with "xafs functions" knowing how to treat it (ie, check for XASGroup type, then check for the looser "first argument group")
+   - XASGroup needs a MODE (trans, total fluor yield, partial/energy-dispersive fluor, HERFD, calculation, etc), settable at read time, or later.   The pre-edge/normalization (and maybe other) "XAFS" functions may want to use this to modify defaults or methods used.  Notably, the normalization method might depend on MODE.
+
+3. Larix Group Browser:
+   - consider making this a tree structure
+   - explore options for a better wx Shell/Browser interface.
+
+4. Unzoom bugs:
+   - for some dialogs ("rebin"?), unzoom and "unzoom all" seem weird or wrong or something.
+
+5. User survey:
+   - construct and send a user survey about Larix and usage of Python/Larch.   Aim for conference poster.
+
+ 
