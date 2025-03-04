@@ -6,22 +6,21 @@ Revising the public wiki for development topics
 ### 2025-Feb-28 meeting notes
 
 1. Larix tasks related to pre-edge/normalization
-    - add: plot multiple spectra with energy relative to E0
+    - add: plot multiple spectra with energy relative to E0 ([#563](https://github.com/xraypy/xraylarch/issues/563))
     - add: read in data as normalized data, do not re-do normalization
-    - add: option to normalize by area, and an option to normalize by "max-min"
+    - add: option to normalize by area, and an option to normalize by "max-min" ([#531](https://github.com/xraypy/xraylarch/issues/563))
 
-2. Python/Larix Data Groups
+2. Python/Larix Data Groups ([#552](https://github.com/xraypy/xraylarch/issues/563))
    - create and use XASGroup that acts more object-like, with "xafs functions" knowing how to treat it (ie, check for XASGroup type, then check for the looser "first argument group")
    - XASGroup needs a MODE (trans, total fluor yield, partial/energy-dispersive fluorescence, HERFD, calculation, etc), settable at read time, or later.   The pre-edge/normalization (and maybe other) "XAFS" functions may want to use this to modify defaults or methods used.  Notably, the normalization method might depend on MODE.
    - Mode should be available to set on "read column file", but also sett-able from the Normalization page. 
-
 
 3. Larix Group Browser:
    - consider making this a tree structure
    - explore options for a better wx Shell/Browser interface.
 
 4. Unzoom bugs:
-   - for some dialogs ("rebin"?), unzoom and "unzoom all" seem weird or wrong or something.
+   - for some dialogs ("rebin"?), unzoom and "unzoom all" seem weird or wrong or something. ([#559](https://github.com/xraypy/xraylarch/issues/563))
 
 5. User survey:
    - construct and send a user survey about Larix and usage of Python/Larch.   Aim for conference poster.
