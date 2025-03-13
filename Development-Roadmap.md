@@ -25,4 +25,22 @@ Revising the public wiki for development topics
 5. User survey:
    - construct and send a user survey about Larix and usage of Python/Larch.   Aim for conference poster.
 
+Meeting with S Kelly 13-March:
+
+1. normalization panel:  allow selecting a new group to NOT always update the plot to the individual group.
+
+2. exafs panel:  plot un-normalized mu + bkg
+
+3. copy group should go just below copied group
+
+4. mback normalization not plotting:  copy group, select mback, then plot with the original (polynomial-only) group.
+
+
+
+
+
+Both  swap "plot one" and "plot selected"... allow 
+
+
+
  
