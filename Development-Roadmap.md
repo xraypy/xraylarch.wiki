@@ -43,4 +43,13 @@ Both  swap "plot one" and "plot selected"... allow
 
 
 
+20-March, with Shelly
+
+Auto-align/energy shift:   select groups by name pattern
+   auto-align many, make report, apply a shift to each group
+   toggle to auto-apply energy shift
+
+
+
+
  
