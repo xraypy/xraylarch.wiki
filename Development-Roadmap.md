@@ -45,6 +45,12 @@ Auto-align/energy shift:   select groups by name pattern
 Both  swap "plot one" and "plot selected"... allow 
 
 
+## 2025-March-28
+
+  Larixite changes....
+
+
+  Read without Normalization .
 
 
 
