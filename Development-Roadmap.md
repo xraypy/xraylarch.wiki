@@ -4,8 +4,14 @@ Revising the public wiki for development topics. Newer notes first.
 
 ## 2025-March-28 Meetings
 
-  Larixite?
-  User Survey?
+  Larixite changes: refactored to allow saving a cluster or CIF structure (for FDMNES) separately. 
+
+  For 2025.2.0: Read without Normalization, for FDMNES and Feff calculations.
+
+  For 2025.2.0: New Curve-fitting Panel.  But also: can we move the pre-edge baseline out of the pre-edge page, and maybe allow "exclude range" more generally?
+
+  Discussed idea of user survey, and poster on Larix for XAFS conference.
+
 
 ## 2025-March-20, with Shelly
 
@@ -44,12 +50,3 @@ Auto-align/energy shift:  select groups by name pattern
 
 Both  swap "plot one" and "plot selected"... allow 
 
-## 2025-March-28
-
-  Larixite changes: refactored to allow saving a cluster or CIF structure (for FDMNES) separately. 
-
-  For 2025.2.0: Read without Normalization, for FDMNES and Feff calculations.
-
-  For 2025.2.0: New Curve-fitting Panel.  But also: can we move the pre-edge baseline out of the pre-edge page, and maybe allow "exclude range" more generally?
-
-  Discussed idea of user survey, and poster on Larix for XAFS conference.
