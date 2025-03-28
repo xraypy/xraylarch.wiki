@@ -52,4 +52,4 @@ Both  swap "plot one" and "plot selected"... allow
 
   For 2025.2.0: New Curve-fitting Panel.  But also: can we move the pre-edge baseline out of the pre-edge page, and maybe allow "exclude range" more generally?
 
-
+  Discussed idea of user survey, and poster on Larix for XAFS conference.
