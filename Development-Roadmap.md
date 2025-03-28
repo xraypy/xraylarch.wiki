@@ -1,4 +1,4 @@
-## Larch Development Roadmap
+# Larch Development Roadmap
 
 Revising the public wiki for development topics. Newer notes first.
 
@@ -13,7 +13,7 @@ Auto-align/energy shift:   select groups by name pattern
    auto-align many, make report, apply a shift to each group
    toggle to auto-apply energy shift
 
-### 2025-Feb-28 meeting notes
+## 2025-Feb-28 meeting notes
 
 1. Larix tasks related to pre-edge/normalization
     - add: plot multiple spectra with energy relative to E0 ([#563](https://github.com/xraypy/xraylarch/issues/563)) [partly done]
@@ -35,16 +35,12 @@ Auto-align/energy shift:   select groups by name pattern
 5. User survey:
    - construct and send a user survey about Larix and usage of Python/Larch.   Aim for conference poster.
 
-## Meeting with S Kelly 13-March:
+## 2025-March-13, meeting with S Kelly
 
 1. normalization panel:  allow selecting a new group to NOT always update the plot to the individual group. (done).
-
 2. exafs panel:  plot un-normalized mu + bkg
-
 3. copy group should go just below copied group
-
 4. mback normalization not plotting:  copy group, select mback, then plot with the original (polynomial-only) group.
-
 
 Both  swap "plot one" and "plot selected"... allow 
 
