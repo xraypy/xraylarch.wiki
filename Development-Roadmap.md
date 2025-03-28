@@ -6,7 +6,7 @@ Revising the public wiki for development topics
 ### 2025-Feb-28 meeting notes
 
 1. Larix tasks related to pre-edge/normalization
-    - add: plot multiple spectra with energy relative to E0 ([#563](https://github.com/xraypy/xraylarch/issues/563))
+    - add: plot multiple spectra with energy relative to E0 ([#563](https://github.com/xraypy/xraylarch/issues/563)) [partly done]
     - add: read in data as normalized data, do not re-do normalization
     - add: option to normalize by area, and an option to normalize by "max-min" ([#531](https://github.com/xraypy/xraylarch/issues/563))
 
@@ -25,9 +25,9 @@ Revising the public wiki for development topics
 5. User survey:
    - construct and send a user survey about Larix and usage of Python/Larch.   Aim for conference poster.
 
-Meeting with S Kelly 13-March:
+## Meeting with S Kelly 13-March:
 
-1. normalization panel:  allow selecting a new group to NOT always update the plot to the individual group.
+1. normalization panel:  allow selecting a new group to NOT always update the plot to the individual group. (done).
 
 2. exafs panel:  plot un-normalized mu + bkg
 
@@ -36,20 +36,21 @@ Meeting with S Kelly 13-March:
 4. mback normalization not plotting:  copy group, select mback, then plot with the original (polynomial-only) group.
 
 
-
-
-
 Both  swap "plot one" and "plot selected"... allow 
 
 
 
-20-March, with Shelly
+## March-20, with Shelly
 
 Auto-align/energy shift:   select groups by name pattern
    auto-align many, make report, apply a shift to each group
    toggle to auto-apply energy shift
 
 
+## 2025-March 28 Meetings
+
+  Larixite?
+  User Survey?
 
 
  
