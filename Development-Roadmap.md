@@ -1,7 +1,17 @@
 ## Larch Development Roadmap
 
-Revising the public wiki for development topics
+Revising the public wiki for development topics. Newer notes first.
 
+## 2025-March-28 Meetings
+
+  Larixite?
+  User Survey?
+
+## 2025-March-20, with Shelly
+
+Auto-align/energy shift:   select groups by name pattern
+   auto-align many, make report, apply a shift to each group
+   toggle to auto-apply energy shift
 
 ### 2025-Feb-28 meeting notes
 
@@ -40,17 +50,6 @@ Both  swap "plot one" and "plot selected"... allow
 
 
 
-## March-20, with Shelly
-
-Auto-align/energy shift:   select groups by name pattern
-   auto-align many, make report, apply a shift to each group
-   toggle to auto-apply energy shift
-
-
-## 2025-March 28 Meetings
-
-  Larixite?
-  User Survey?
 
 
  
