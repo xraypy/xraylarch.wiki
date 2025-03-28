@@ -9,8 +9,8 @@ Revising the public wiki for development topics. Newer notes first.
 
 ## 2025-March-20, with Shelly
 
-Auto-align/energy shift:   select groups by name pattern
-   auto-align many, make report, apply a shift to each group
+Auto-align/energy shift:  select groups by name pattern
+   auto-align many, make reports, apply a shift to each group
    toggle to auto-apply energy shift
 
 ## 2025-Feb-28 meeting notes
@@ -44,13 +44,11 @@ Auto-align/energy shift:   select groups by name pattern
 
 Both  swap "plot one" and "plot selected"... allow 
 
-
 ## 2025-March-28
 
-  Larixite changes....
+  Larixite changes
 
-  Read without Normalization, for FDMNES and Feff calculations.
+  For 2025.2.0:   Read without Normalization, for FDMNES and Feff calculations.
 
 
-
- 
+  For 2025.2.0:  Curve-fitting:  can we move pre-edge baseline out of the pre-edge page, and maybe allow "exclude range" more generally....
