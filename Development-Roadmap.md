@@ -48,8 +48,8 @@ Both  swap "plot one" and "plot selected"... allow
 
   Larixite changes
 
-  For 2025.2.0:   Read without Normalization, for FDMNES and Feff calculations.
+  For 2025.2.0: Read without Normalization, for FDMNES and Feff calculations.
 
-  For 2025.2.0:  Curve-fitting:  can we move pre-edge baseline out of the pre-edge page, and maybe allow "exclude range" more generally?
+  For 2025.2.0: New Curve-fitting Panel.  But also: can we move the pre-edge baseline out of the pre-edge page, and maybe allow "exclude range" more generally?
 
 
