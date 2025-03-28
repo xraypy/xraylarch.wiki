@@ -46,7 +46,7 @@ Both  swap "plot one" and "plot selected"... allow
 
 ## 2025-March-28
 
-  Larixite changes
+  Larixite changes: refactored to allow saving a cluster or CIF structure (for FDMNES) separately. 
 
   For 2025.2.0: Read without Normalization, for FDMNES and Feff calculations.
 
