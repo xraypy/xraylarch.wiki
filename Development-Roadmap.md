@@ -49,8 +49,7 @@ Both  swap "plot one" and "plot selected"... allow
 
   Larixite changes....
 
-
-  Read without Normalization .
+  Read without Normalization, for FDMNES and Feff calculations.
 
 
 
