@@ -12,6 +12,18 @@ Revising the public wiki for development topics. Newer notes first.
 
   Discussed idea of user survey, and poster on Larix for XAFS conference.
 
+## 2025-March-28 Shelly
+
+ Add X-ranges (E and K and R) for EXAFS Plots.  Inherit energy choices? 
+
+ EXAFS: Plotting Selected shows [u(E) + u0(E)], like it did not process correctly. 
+
+ Allow plotting merged group with std dev
+
+ Merge group inheriting reference ??
+
+ Spline Eclamp1 too strong
+
 
 ## 2025-March-20, with Shelly
 
