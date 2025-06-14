@@ -2,6 +2,17 @@
 
 Revising the public wiki for development topics. Newer notes first.
 
+## 2025-12-June, S Kelly
+ - pip install darkdetect
+ - Victoreen not copied to groups
+ - Polynomial not copied to groups
+ - xasnorm copy to groups and multi-plot is probably doing too much processing with form, not config
+           weirdness in polynomial order (when Athena?)
+
+ - energy calib: make "current Group" consistent  -- just use current group from main window
+
+
+
 ## 2025-March-28 Meetings
 
   Larixite changes: refactored to allow saving a cluster or CIF structure (for FDMNES) separately. 
